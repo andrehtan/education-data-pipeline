@@ -9,6 +9,8 @@ source = rest_api_source({
     "resources": [
         {
             "name": "districts",
+	    "write_disposition": "merge",
+	    "primary_key": ["leaid", "year"],
             "endpoint": {
                 "path": "school-districts/ccd/directory/2024/",
                 "params": {"fips": 31},
