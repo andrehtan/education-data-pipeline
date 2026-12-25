@@ -1,1 +1,2 @@
 duckdb==2.0.1
+dlt[duckdb]==1.34.0
