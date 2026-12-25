@@ -1,5 +1,3 @@
-[200~# CLAUDE.md
-
 ## Project
 End-to-end education data pipeline, built as a portfolio project.
 

@@ -1,6 +1,8 @@
 import dlt
 from dlt.sources.rest_api import rest_api_source
 
+NEBRASKA_FIPS = 31
+
 def districts_source(year):
     return rest_api_source({
         "client": {
@@ -14,7 +16,7 @@ def districts_source(year):
                 "primary_key": ["leaid", "year"],
                 "endpoint": {
                     "path": f"school-districts/ccd/directory/{year}/",
-                    "params": {"fips": 31},
+                    "params": {"fips": NEBRASKA_FIPS},
                     "data_selector": "results",
                 },
             },
